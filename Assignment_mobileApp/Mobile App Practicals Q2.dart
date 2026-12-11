@@ -165,11 +165,11 @@ class CoursesTab extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final courses = <Course>[
-      Course('Mobile App Development', 'Dr. Mensah', Icons.phone_android),
-      Course('Data Structures', 'Prof. Boateng', Icons.hub),
-      Course('Database Systems', 'Dr. Agyeman', Icons.storage),
+      Course('Mobile App Development', 'Mr. Emmanuel Botchway', Icons.phone_android),
+      Course('Data Structures', 'Dr. Samuel O. Frimpong', Icons.hub),
+      Course('Database Systems', 'Dr. Micheal Opoku', Icons.storage),
       Course('Operating Systems', 'Dr. Owusu', Icons.memory),
-      Course('Computer Networks', 'Dr. Arthur', Icons.router),
+      Course('Computer Networks', 'Mr. Jacob Mensah', Icons.router),
     ];
 
     return ListView.separated(
