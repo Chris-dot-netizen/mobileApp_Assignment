@@ -168,7 +168,7 @@ class CoursesTab extends StatelessWidget {
       Course('Mobile App Development', 'Mr. Emmanuel Botchway', Icons.phone_android),
       Course('Data Structures', 'Dr. Samuel O. Frimpong', Icons.hub),
       Course('Database Systems', 'Dr. Micheal Opoku', Icons.storage),
-      Course('Operating Systems', 'Dr. Owusu', Icons.memory),
+      Course('Operating Systems', 'Mr.Stephen Afrifa', Icons.memory),
       Course('Computer Networks', 'Mr. Jacob Mensah', Icons.router),
     ];
 
