@@ -58,8 +58,8 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     // Replace with your own details.
     const yourName = 'Your Name';
-    const yourCourse = 'BSc. Computer Science';
-    const yourUniversity = 'Your University';
+    const yourCourse = 'BSc. Information Technology';
+    const yourUniversity = 'University of Energy and Natural Resources';
 
     return Scaffold(
       appBar: AppBar(
