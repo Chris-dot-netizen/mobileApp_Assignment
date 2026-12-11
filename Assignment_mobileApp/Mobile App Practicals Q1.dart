@@ -47,7 +47,7 @@ class _HomeScreenState extends State<HomeScreen> {
   void _showWelcomeSnack() {
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(
-        content: Text('Hello, Your Name! Welcome to the Student Info Manager.'),
+        content: Text('Hello, Chris! Welcome to the Student Info Manager.'),
         behavior: SnackBarBehavior.floating,
         duration: Duration(seconds: 2),
       ),
@@ -57,7 +57,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     // Replace with your own details.
-    const yourName = 'Your Name';
+    const yourName = 'DA-ROCHA CHRIS KWAKU FRIMPONG';
     const yourCourse = 'BSc. Information Technology';
     const yourUniversity = 'University of Energy and Natural Resources';
 
